@@ -1,0 +1,2 @@
+C:\Users\bryan.hcoliveira\source\repos\ClinicaVeterinaria\ClinicaVeterinaria\obj\Debug\ClinicaVeterinaria.csproj.AssemblyReference.cache
+C:\Users\bryan.hcoliveira\source\repos\ClinicaVeterinaria\ClinicaVeterinaria\obj\Debug\ClinicaVeterinaria.csproj.CoreCompileInputs.cache
