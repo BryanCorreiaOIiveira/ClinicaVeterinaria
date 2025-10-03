@@ -113,7 +113,7 @@ namespace ClinicaVeterinaria
                     return msg;
                 }//fim do if
             }//fim do método
-            return "\n\nCódigo informedo não foi encontrando!";
+            return "\n\nCódigo informado não foi encontrando!";
         }//fim do método
         
         public string Atualizar(int codigo, string campo, string novoDado) 

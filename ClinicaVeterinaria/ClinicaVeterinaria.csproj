@@ -95,6 +95,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Endereco.cs" />
+    <Compile Include="EnderecoDAO.cs" />
+    <Compile Include="MedicamentoDAO.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="RacaDAO.cs" />
