@@ -24,7 +24,7 @@ namespace ClinicaVeterinaria
         public string msg;
         public RacaDAO()
         { 
-            //Connectar com banco
+            //Conectar com banco
             conexao = new MySqlConnection("server=localhost;DataBase=ClinicaVeterinaria;uid=root;Password=;convert Zero DataTime=True");
             try
             {

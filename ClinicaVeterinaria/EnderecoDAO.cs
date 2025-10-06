@@ -48,7 +48,7 @@ namespace ClinicaVeterinaria
         {
             try
             {
-                dados = $"(''.'{logradouro}')";
+                dados = $"('','{logradouro}','{numero}','{bairro}','{cidade}','{estado}','{pais}','{cep}')";
                 comando = $"Insert into categoria(código, logradouro, numero, bairro, cidade, estado, pais, cep) values{dados}";
 
                 MySqlCommand sql = new MySqlCommand(comando, conexao);

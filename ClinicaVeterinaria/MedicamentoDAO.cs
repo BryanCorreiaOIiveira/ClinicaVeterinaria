@@ -47,7 +47,7 @@ namespace ClinicaVeterinaria
         {
             try
             {
-                dados = $"(''.'{descricao}')";
+                dados = $"(''.'{descricao}','{dosagem}','{unidadeDeMedida}','{principioAtivo}','{validade}')";
                 comando = $"Insert into Medicamento(código, descricao, dosagem, unidadeDeMedida, principioAtivo, validade) values{dados}";
 
                 MySqlCommand sql = new MySqlCommand(comando, conexao);
